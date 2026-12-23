@@ -1,0 +1,6 @@
+MorphLite 1.12.2 source prototype.
+Includes survival unlock tracking, creative unlock bypass, searchable/scrollable selection GUI,
+server-side selection validation, and client-side mob-model disguise rendering for player entities.
+Not compiled or runtime-tested in this environment. Does not copy mob health/attributes,
+attacks, special abilities, AI, sounds, or interactions. Mod entities with special spawn data
+may not render correctly. Treat as experimental source, not a verified release JAR.
